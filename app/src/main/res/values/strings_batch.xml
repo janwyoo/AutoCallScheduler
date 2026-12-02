@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_batch">批量拨打</string>
+    <string name="batch_title">批量定时拨打</string>
+    <string name="batch_channel">批量拨打</string>
+    <string name="batch_numbers_label">电话号码列表</string>
+    <string name="batch_numbers_hint">每行一个号码，也可用逗号 / 分号分隔。没写区号的按默认国家区号处理</string>
+    <string name="batch_import">从文件导入 (txt/csv)</string>
+    <string name="batch_clear">清空列表</string>
+    <string name="batch_count_zero">共 0 个号码</string>
+    <string name="batch_count">共 %1$d 个号码</string>
+    <string name="batch_interval_label">每隔多少分钟拨打一次</string>
+    <string name="batch_interval_hint">例如 5（可填小数，最小 0.1）</string>
+    <string name="batch_rounds_label">循环轮数</string>
+    <string name="batch_rounds_hint">1 = 整个列表拨一遍，0 = 无限循环</string>
+    <string name="batch_max_label">最长运行时间（分钟，可选）</string>
+    <string name="batch_max_hint">0 = 不限制</string>
+    <string name="batch_start">开始</string>
+    <string name="batch_stop">停止</string>
+    <string name="batch_status_idle">未运行</string>
+    <string name="batch_tips">说明：不带区号的号码（如 13800138000）会自动加上默认国家区号（默认 +86）；已带 +852、00852、+1 等区号的保持不变。点击开始后立即拨出第一个号码，之后每隔设定的分钟数按列表顺序拨下一个。间隔要比通话时间长，或设置自动挂断（需开启无障碍并授予“接听电话”权限），否则上一通没结束时这一通会被跳过。任务在前台服务中运行（通知栏可见），随时可点“停止”。</string>
+    <string name="batch_err_no_number">请至少输入一个号码</string>
+    <string name="batch_err_invalid">号码格式不正确：%1$s</string>
+    <string name="batch_err_interval">间隔不能小于 0.1 分钟</string>
+    <string name="batch_err_hangup_range">自动挂断的秒数必须小于拨打间隔</string>
+    <string name="batch_perm_required">需要电话权限</string>
+    <string name="batch_import_failed">读取文件失败</string>
+    <string name="batch_confirm_title">确认开始批量拨打？</string>
+    <string name="batch_confirm_msg">共 %1$d 个号码，每 %2$s 分钟拨一次，总计 %3$s 通。\n将真实拨出电话，可能产生话费。</string>
+    <string name="batch_confirm_example">号码示例：%1$s → 实际拨出 %2$s</string>
+    <string name="batch_unlimited">无限</string>
+    <string name="batch_msg_starting">正在启动…</string>
+    <string name="batch_msg_progress">已拨打 %1$d / %2$s，最近：%3$s</string>
+    <string name="batch_msg_next">；下一次 %1$s</string>
+    <string name="batch_msg_skipped">（已跳过：上一通电话未结束）</string>
+    <string name="batch_msg_done">已完成</string>
+    <string name="batch_msg_stopped">已停止</string>
+    <string name="batch_countdown">距离下一次拨打 %1$s</string>
+    <string name="cc_label">默认国家区号</string>
+    <string name="cc_hint">不带 +，例如 86（中国）、852（香港）、1（美加）</string>
+    <string name="cc_dialog_msg">没有写区号的号码会自动加上这个区号拨出（默认 86，即 +86）。已带 +、00 区号的号码不受影响。</string>
+    <string name="cc_saved">默认国家区号已设为 +%1$s</string>
+    <string name="cc_invalid">区号格式不正确，请输入 1~4 位数字（不以 0 开头）</string>
+    <string name="hangup_answered_label">接通后自动挂断（秒）</string>
+    <string name="hangup_answered_hint">对方接听后过多少秒挂断，0 = 不启用</string>
+    <string name="hangup_noanswer_label">无人接听自动挂断（秒）</string>
+    <string name="hangup_noanswer_hint">拨出后多少秒内没人接听就挂断，0 = 不启用</string>
+    <string name="hangup_answered_hint_single">0 = 不启用，例如 30</string>
+    <string name="hangup_noanswer_hint_single">0 = 不启用，例如 25</string>
+    <string name="hangup_perm_retry">请先允许“接听电话”权限，然后再点一次</string>
+    <string name="a11y_label">定时自动拨号 - 通话状态检测</string>
+    <string name="a11y_description">仅在本应用拨出电话期间读取系统通话界面，用来判断对方是否已接听（出现通话计时），以便按设定自动挂断。不会读取、保存或上传其他内容。</string>
+    <string name="a11y_dialog_title">需要开启无障碍服务</string>
+    <string name="a11y_dialog_msg">“接通后自动挂断”和“无人接听自动挂断”需要判断对方是否已接听。Android 不向普通应用提供这个信息，所以本应用通过无障碍服务读取系统通话界面里的通话计时来判断。\n\n请在“设置 → 无障碍”里找到「定时自动拨号 - 通话状态检测」并开启，然后回来再点一次。\n\n（Android 13 及以上若提示“受限制的设置”，请先在 设置 → 应用 → 定时自动拨号 → 右上角菜单 里选择“允许受限制的设置”。）</string>
+    <string name="a11y_open_settings">去开启</string>
+    <string name="wd_answered">对方已接听</string>
+    <string name="wd_hangup_noanswer">%1$d 秒无人接听，已自动挂断</string>
+    <string name="wd_hangup_answered">接通 %1$d 秒后已自动挂断</string>
+    <string name="wd_hangup_failed">自动挂断失败（缺少权限或系统不支持）</string>
+    <string name="wd_cannot_detect">未检测到系统通话界面，无法判断是否接听，未自动挂断</string>
+</resources>
